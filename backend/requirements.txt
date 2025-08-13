@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+rapidfuzz
+PyPDF2
+scikit-learn
